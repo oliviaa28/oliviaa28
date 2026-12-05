@@ -22,7 +22,7 @@ public class Olivia {
 
 }
 ```
-### what I work with
+### what I work/worked with
 
 <p align="left">
 <img src="https://skillicons.dev/icons?i=java,python,cpp,c,mysql,linux,bash,git,html,css,blender" />
