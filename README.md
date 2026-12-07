@@ -8,8 +8,6 @@
 
 I write code because I like the moment it finally stops arguing with me.
 
-Outside of code, I'm a world champion in martial arts. It taught me most of what I know about learning anything:
-repeat the boring parts until they're automatic, and stay calm when things go wrong halfway through.
 
 ```java
 public class Olivia {
